@@ -18,8 +18,8 @@ output_program: file1.c file2.c
 clean:
 	rm -f $(TARGETS)
 
-<<<<<<< HEAD
+	HEAD
 .PHONY: all clean
-=======
+
 .PHONY: all clean
->>>>>>> 4ffdbd7e9b20ac8ff0790d6d371702d8a07156c2
+	4ffdbd7e9b20ac8ff0790d6d371702d8a07156c2
