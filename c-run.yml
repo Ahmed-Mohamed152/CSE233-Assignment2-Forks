@@ -20,4 +20,8 @@ jobs:
           echo "=== fork ==="
           ./fork
           echo "=== output_program ==="
+<<<<<<< HEAD
           ./output_program
+=======
+          ./output_program
+>>>>>>> 4ffdbd7e9b20ac8ff0790d6d371702d8a07156c2
