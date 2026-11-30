@@ -18,7 +18,7 @@ output_program: file1.c file2.c
 clean:
 	rm -f $(TARGETS)
 
-	HEAD
+
 .PHONY: all clean
 
 .PHONY: all clean
